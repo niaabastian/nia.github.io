@@ -1,0 +1,261 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #1E293B;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(30,41,59,0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    color: #facc15;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* efek garis bawah */
+nav ul li a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #facc15;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* CONTAINER */
+.container {
+    padding: 60px 40px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* HOME */
+.home {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2, #ff6a88);
+    background-size: 300% 300%;
+    animation: gradient 8s ease infinite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+@keyframes gradient {
+    0% {background-position: 0%}
+    50% {background-position: 100%}
+    100% {background-position: 0%}
+}
+
+/* FOTO */
+.home img {
+    width: 160px;
+    height: 160px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.home img:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* TEXT */
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff6a88, #ff99ac);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* SOSMED */
+.sosmed a {
+    display: inline-block;
+    margin: 10px 10px 0 0;
+    padding: 10px 18px;
+    background: linear-gradient(45deg, #38BDF8, #6366F1);
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sosmed a:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #1E293B;
+    color: white;
+    margin-top: 40px;
+}
+/* CV GRID */
+.cv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.cv-grid div {
+    background: #F8FAFC;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.cv-grid div:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT FORM */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #6366F1;
+}
+/* ABOUT */
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-img img {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+/* SKILL */
+.skills {
+    margin-top: 30px;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 10px;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* LEVEL SKILL */
+.fill.html {
+    width: 80%;
+    background: linear-gradient(45deg, #38BDF8, #6366F1);
+}
+
+.fill.figma {
+    width: 75%;
+    background: linear-gradient(45deg, #f43f5e, #fb7185);
+}
+
+.fill.kreatif {
+    width: 90%;
+    background: linear-gradient(45deg, #22c55e, #4ade80);
+}
